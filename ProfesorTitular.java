@@ -1,7 +1,13 @@
-package com.mycompany.ejercicio4pnt4;
+package com.mycompany.ejercicio4punto6;
 
 public class ProfesorTitular extends Profesor {
-    protected void imprimir() {
-        System.out.println("Es un profesor titular.");
+    public int años = 0;
+
+    protected void imprimir(){
+        System.out.println("Es un Profesor Titular.");
     }
+    
+    protected void imprimirAños() {
+        System.out.println("Años = " + años);
+    }    
 }
