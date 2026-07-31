@@ -15,7 +15,7 @@ public class ArticuloCientifico {
     }
 
     // Segundo constructor
-    public ArticuloCientifico(String titulo, String autor, String[] palabrasClaves, String publicacion, int ano) {
+    public ArticuloCientifico(String titulo, String autor, String[] palabrasClaves, String publicacion, int fecha) {
         this(titulo, autor);
         this.palabrasClaves = palabrasClaves;
         this.publicacion = publicacion;
@@ -23,8 +23,8 @@ public class ArticuloCientifico {
     }
 
     // Tercer constructor
-    public ArticuloCientifico(String titulo, String autor, String[] palabrasClaves, String publicacion, int ano, String resumen) {
-        this(titulo, autor, palabrasClaves, publicacion, ano); 
+    public ArticuloCientifico(String titulo, String autor, String[] palabrasClaves, String publicacion, int fecha, String resumen) {
+        this(titulo, autor, palabrasClaves, publicacion, fecha); 
         this.resumen = resumen;
     }
 
